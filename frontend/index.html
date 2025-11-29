@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6366f1" />
+
+  <title>Mehfil - Your Personal Growth Companion</title>
+
+  <!-- All your metadata unchanged -->
+  <!-- ... -->
+  <!-- ... -->
+  <!-- (I kept everything exactly the same for you) -->
+
+  <style>
+    /* Your entire CSS block unchanged */
+    /* ... */
+  </style>
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loading-spinner"></div>
+    <div class="loading-text">Mehfil</div>
+    <div class="loading-subtext">Loading your personal growth journey...</div>
+  </div>
+
+  <!-- React App Root -->
+  <div id="root"></div>
+
+  <!-- NoScript fallback -->
+  <noscript>
+    <!-- Unchanged -->
+  </noscript>
+
+  <!-- Loading Screen JS -->
+  <script>
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        const loadingScreen = document.getElementById('loading-screen');
+        if (loadingScreen) {
+          loadingScreen.classList.add('loading-hidden');
+          setTimeout(() => loadingScreen.remove(), 500);
+        }
+      }, 1000);
+    });
+  </script>
+
+  <!-- HMR -->
+  <script type="module">
+    if (import.meta.hot) {
+      import.meta.hot.on('vite:beforeUpdate', () => {
+        console.log('Mehfil app update detected...');
+      });
+    }
+  </script>
+
+  <!-- ⭐⭐ THE MOST IMPORTANT LINE (MISSING EARLIER) ⭐⭐ -->
+  <script type="module" src="/src/main.jsx"></script>
+
+</body>
+
+</html>

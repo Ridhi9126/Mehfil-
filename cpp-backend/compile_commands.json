@@ -1,0 +1,32 @@
+[
+  {
+    "directory": "C:/users/acer/Desktop/MEHFIL/cpp-backend",
+    "command": "g++ -std=c++17 -O2 -I./include -Wall -Wextra -DMEHFIL_EXPORTS -c -o build/algorithms.o src/algorithms.cpp",
+    "file": "src/algorithms.cpp"
+  },
+  {
+    "directory": "C:/users/acer/Desktop/MEHFIL/cpp-backend",
+    "command": "g++ -std=c++17 -O2 -I./include -Wall -Wextra -DMEHFIL_EXPORTS -c -o build/data_structures.o src/data_structures.cpp",
+    "file": "src/data_structures.cpp"
+  },
+  {
+    "directory": "C:/users/acer/Desktop/MEHFIL/cpp-backend",
+    "command": "g++ -std=c++17 -O2 -I./include -Wall -Wextra -DMEHFIL_EXPORTS -c -o build/file_handling.o src/file_handling.cpp",
+    "file": "src/file_handling.cpp"
+  },
+  {
+    "directory": "C:/users/acer/Desktop/MEHFIL/cpp-backend",
+    "command": "g++ -std=c++17 -O2 -I./include -Wall -Wextra -DMEHFIL_EXPORTS -c -o build/mehfil_core.o src/mehfil_core.cpp",
+    "file": "src/mehfil_core.cpp"
+  },
+  {
+    "directory": "C:/users/acer/Desktop/MEHFIL/cpp-backend",
+    "command": "g++ -std=c++17 -O2 -I./include -Wall -Wextra -DMEHFIL_EXPORTS -c -o build/utils.o src/utils.cpp",
+    "file": "src/utils.cpp"
+  },
+  {
+    "directory": "C:/users/acer/Desktop/MEHFIL/cpp-backend",
+    "command": "g++ -shared -o build/libmehfil.dll build/algorithms.o build/data_structures.o build/file_handling.o build/mehfil_core.o build/utils.o",
+    "file": "build/libmehfil.dll"
+  }
+]

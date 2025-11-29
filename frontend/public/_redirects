@@ -1,0 +1,45 @@
+# Mehfil - Netlify Redirects
+
+# SPA Routing - Redirect all routes to index.html
+/*    /index.html   200
+
+# API Proxy (if using serverless functions)
+# /api/*  https://api.mehfil.app/api/:splat  200
+
+# Redirect www to non-www (uncomment if needed)
+# https://www.mehfil.app/*  https://mehfil.app/:splat  301!
+
+# Force HTTPS (uncomment if needed)
+# http://mehfil.app/*  https://mehfil.app/:splat  301!
+
+# Custom redirects
+/home    /    301
+/app     /dashboard    301
+/register /signup    301
+
+# Security headers
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-XSS-Protection: 1; mode=block
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Cache control for static assets
+/assets/*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*.png
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+# No cache for HTML
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate

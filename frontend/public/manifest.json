@@ -1,0 +1,124 @@
+{
+  "name": "Mehfil - Personal Growth Space",
+  "short_name": "Mehfil",
+  "description": "Your personal space for growth and connection. Track your mood, build habits, and connect with like-minded individuals.",
+  "version": "1.0.0",
+  "author": "Mehfil Team",
+  "lang": "en-US",
+  "dir": "ltr",
+  "theme_color": "#667eea",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/mobile-1.png",
+      "sizes": "375x667",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Mehfil Dashboard showing mood tracking and daily affirmations"
+    },
+    {
+      "src": "/screenshots/desktop-1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Mehfil desktop interface with habit tracking and journaling features"
+    }
+  ],
+  "categories": ["health", "social", "lifestyle", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Log Mood",
+      "short_name": "Mood",
+      "description": "Quickly log your current mood",
+      "url": "/dashboard?action=log-mood",
+      "icons": [
+        {
+          "src": "/icons/mood-shortcut.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Write Journal",
+      "short_name": "Journal",
+      "description": "Start a new journal entry",
+      "url": "/dashboard/self-help?tab=journal",
+      "icons": [
+        {
+          "src": "/icons/journal-shortcut.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "View Habits",
+      "short_name": "Habits",
+      "description": "Check and complete your daily habits",
+      "url": "/dashboard/self-help?tab=habits",
+      "icons": [
+        {
+          "src": "/icons/habits-shortcut.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "iarc_rating_id": "",
+  "handle_links": "preferred"
+}

@@ -1,0 +1,330 @@
+/* Light Theme - Mehfil */
+:root {
+  /* Primary Colors */
+  --color-primary-50: #f7fafc;
+  --color-primary-100: #edf2f7;
+  --color-primary-200: #e2e8f0;
+  --color-primary-300: #cbd5e0;
+  --color-primary-400: #a0aec0;
+  --color-primary-500: #718096;
+  --color-primary-600: #4a5568;
+  --color-primary-700: #2d3748;
+  --color-primary-800: #1a202c;
+  --color-primary-900: #171923;
+
+  /* Brand Colors */
+  --color-brand-primary: #667eea;
+  --color-brand-primary-hover: #5a67d8;
+  --color-brand-secondary: #764ba2;
+  --color-brand-accent: #f6ad55;
+  --color-brand-accent-hover: #ed8936;
+
+  /* Semantic Colors */
+  --color-success-50: #f0fff4;
+  --color-success-100: #c6f6d5;
+  --color-success-500: #48bb78;
+  --color-success-600: #38a169;
+  --color-success-700: #2f855a;
+
+  --color-warning-50: #fffaf0;
+  --color-warning-100: #feebc8;
+  --color-warning-500: #ed8936;
+  --color-warning-600: #dd6b20;
+  --color-warning-700: #c05621;
+
+  --color-error-50: #fff5f5;
+  --color-error-100: #fed7d7;
+  --color-error-500: #f56565;
+  --color-error-600: #e53e3e;
+  --color-error-700: #c53030;
+
+  --color-info-50: #ebf8ff;
+  --color-info-100: #bee3f8;
+  --color-info-500: #4299e1;
+  --color-info-600: #3182ce;
+  --color-info-700: #2b6cb0;
+
+  /* Background Colors */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f7fafc;
+  --color-bg-tertiary: #edf2f7;
+  --color-bg-card: #ffffff;
+  --color-bg-overlay: rgba(0, 0, 0, 0.1);
+  --color-bg-backdrop: rgba(0, 0, 0, 0.5);
+
+  /* Text Colors */
+  --color-text-primary: #2d3748;
+  --color-text-secondary: #4a5568;
+  --color-text-muted: #718096;
+  --color-text-inverse: #ffffff;
+  --color-text-on-brand: #ffffff;
+
+  /* Border Colors */
+  --color-border-primary: #e2e8f0;
+  --color-border-secondary: #cbd5e0;
+  --color-border-accent: var(--color-brand-primary);
+  --color-border-focus: var(--color-brand-primary);
+
+  /* Shadow Colors */
+  --color-shadow-light: rgba(0, 0, 0, 0.05);
+  --color-shadow-medium: rgba(0, 0, 0, 0.1);
+  --color-shadow-heavy: rgba(0, 0, 0, 0.15);
+
+  /* Gradient Colors */
+  --gradient-primary: linear-gradient(135deg, var(--color-brand-primary) 0%, var(--color-brand-secondary) 100%);
+  --gradient-secondary: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f6ad55 100%);
+  --gradient-accent: linear-gradient(135deg, var(--color-brand-accent) 0%, #ed8936 100%);
+  --gradient-success: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  --gradient-card: linear-gradient(135deg, #ffffff 0%, #f7fafc 100%);
+
+  /* Component Specific Colors */
+  --color-mood-excellent: #48bb78;
+  --color-mood-good: #68d391;
+  --color-mood-okay: #ecc94b;
+  --color-mood-poor: #ed8936;
+  --color-mood-awful: #f56565;
+
+  --color-habit-completed: #48bb78;
+  --color-habit-pending: #cbd5e0;
+  --color-habit-missed: #f56565;
+
+  --color-achievement-unlocked: #f6ad55;
+  --color-achievement-locked: #a0aec0;
+
+  --color-chat-sent: var(--color-brand-primary);
+  --color-chat-received: var(--color-primary-200);
+
+  /* Focus States */
+  --focus-ring-color: var(--color-brand-primary);
+  --focus-ring-offset: 2px;
+  --focus-ring-width: 2px;
+
+  /* Animation Colors */
+  --color-pulse: var(--color-brand-primary);
+
+  /* Status Colors */
+  --color-online: #48bb78;
+  --color-offline: #a0aec0;
+  --color-away: #ed8936;
+  --color-busy: #f56565;
+}
+
+/* Light Theme Component Styles */
+.theme-light {
+  /* Background Styles */
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+
+  /* Card Styles */
+  .card {
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border-primary);
+    box-shadow: 0 1px 3px var(--color-shadow-light);
+  }
+
+  .card:hover {
+    box-shadow: 0 4px 6px var(--color-shadow-medium);
+  }
+
+  /* Button Styles */
+  .btn-primary {
+    background: var(--gradient-primary);
+    color: var(--color-text-on-brand);
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(135deg, var(--color-brand-primary-hover) 0%, #6b46c1 100%);
+  }
+
+  .btn-secondary {
+    background-color: var(--color-bg-secondary);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border-primary);
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--color-bg-tertiary);
+  }
+
+  /* Input Styles */
+  .input-field {
+    background-color: var(--color-bg-primary);
+    border: 1px solid var(--color-border-primary);
+    color: var(--color-text-primary);
+  }
+
+  .input-field:focus {
+    border-color: var(--color-border-focus);
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  }
+
+  /* Navigation Styles */
+  .nav-item {
+    color: var(--color-text-secondary);
+  }
+
+  .nav-item:hover,
+  .nav-item.active {
+    color: var(--color-brand-primary);
+    background-color: rgba(102, 126, 234, 0.1);
+  }
+
+  /* Mood Tracker Styles */
+  .mood-excellent { background-color: var(--color-mood-excellent); }
+  .mood-good { background-color: var(--color-mood-good); }
+  .mood-okay { background-color: var(--color-mood-okay); }
+  .mood-poor { background-color: var(--color-mood-poor); }
+  .mood-awful { background-color: var(--color-mood-awful); }
+
+  /* Habit Tracker Styles */
+  .habit-completed { 
+    background-color: var(--color-habit-completed);
+    color: white;
+  }
+
+  .habit-pending {
+    background-color: var(--color-habit-pending);
+    color: var(--color-text-muted);
+  }
+
+  .habit-missed {
+    background-color: var(--color-habit-missed);
+    color: white;
+  }
+
+  /* Achievement Styles */
+  .achievement-unlocked {
+    background: linear-gradient(135deg, var(--color-achievement-unlocked), #ed8936);
+    color: white;
+  }
+
+  .achievement-locked {
+    background-color: var(--color-achievement-locked);
+    color: var(--color-text-muted);
+  }
+
+  /* Chat Styles */
+  .chat-message-sent {
+    background-color: var(--color-chat-sent);
+    color: white;
+  }
+
+  .chat-message-received {
+    background-color: var(--color-chat-received);
+    color: var(--color-text-primary);
+  }
+
+  /* Status Indicators */
+  .status-online { background-color: var(--color-online); }
+  .status-offline { background-color: var(--color-offline); }
+  .status-away { background-color: var(--color-away); }
+  .status-busy { background-color: var(--color-busy); }
+
+  /* Special Effects */
+  .glass-effect {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Scrollbar Styles */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-bg-secondary);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border-primary);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-secondary);
+  }
+
+  /* Selection Styles */
+  ::selection {
+    background-color: rgba(102, 126, 234, 0.2);
+    color: var(--color-text-primary);
+  }
+
+  /* Focus Styles */
+  .focus-visible {
+    outline: var(--focus-ring-width) solid var(--focus-ring-color);
+    outline-offset: var(--focus-ring-offset);
+  }
+
+  /* Animation Keyframes */
+  @keyframes pulse-light {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+
+  .pulse {
+    animation: pulse-light 2s ease-in-out infinite;
+  }
+}
+
+/* Light Theme Utility Classes */
+.text-brand { color: var(--color-brand-primary); }
+.bg-brand { background: var(--gradient-primary); }
+.border-brand { border-color: var(--color-brand-primary); }
+
+.text-success { color: var(--color-success-600); }
+.bg-success { background-color: var(--color-success-500); }
+
+.text-warning { color: var(--color-warning-600); }
+.bg-warning { background-color: var(--color-warning-500); }
+
+.text-error { color: var(--color-error-600); }
+.bg-error { background-color: var(--color-error-500); }
+
+.text-info { color: var(--color-info-600); }
+.bg-info { background-color: var(--color-info-500); }
+
+/* Light Theme Responsive Adjustments */
+@media (max-width: 768px) {
+  .theme-light {
+    .card {
+      border-radius: 12px;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+      padding: 12px 20px;
+      font-size: 16px; /* Better for mobile touch */
+    }
+  }
+}
+
+/* Print Styles for Light Theme */
+@media print {
+  .theme-light {
+    --color-bg-primary: #ffffff;
+    --color-text-primary: #000000;
+    --color-text-secondary: #333333;
+    
+    .card {
+      background: white;
+      border: 1px solid #cccccc;
+      box-shadow: none;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+      background: white;
+      color: black;
+      border: 1px solid #cccccc;
+    }
+  }
+}

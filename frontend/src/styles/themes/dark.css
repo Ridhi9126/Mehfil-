@@ -1,0 +1,473 @@
+/* Dark Theme - Mehfil */
+:root[data-theme="dark"] {
+  /* Primary Colors (Inverted) */
+  --color-primary-50: #171923;
+  --color-primary-100: #1a202c;
+  --color-primary-200: #2d3748;
+  --color-primary-300: #4a5568;
+  --color-primary-400: #718096;
+  --color-primary-500: #a0aec0;
+  --color-primary-600: #cbd5e0;
+  --color-primary-700: #e2e8f0;
+  --color-primary-800: #edf2f7;
+  --color-primary-900: #f7fafc;
+
+  /* Brand Colors (Enhanced for dark mode) */
+  --color-brand-primary: #7f9cf5;
+  --color-brand-primary-hover: #667eea;
+  --color-brand-secondary: #9f7aea;
+  --color-brand-accent: #f6ad55;
+  --color-brand-accent-hover: #ed8936;
+
+  /* Semantic Colors (Dark variants) */
+  --color-success-50: #1c4532;
+  --color-success-100: #22543d;
+  --color-success-500: #48bb78;
+  --color-success-600: #68d391;
+  --color-success-700: #9ae6b4;
+
+  --color-warning-50: #744210;
+  --color-warning-100: #7b341e;
+  --color-warning-500: #ed8936;
+  --color-warning-600: #f6ad55;
+  --color-warning-700: #fbd38d;
+
+  --color-error-50: #742a2a;
+  --color-error-100: #7b341e;
+  --color-error-500: #f56565;
+  --color-error-600: #fc8181;
+  --color-error-700: #feb2b2;
+
+  --color-info-50: #1a365d;
+  --color-info-100: #2a4365;
+  --color-info-500: #4299e1;
+  --color-info-600: #63b3ed;
+  --color-info-700: #90cdf4;
+
+  /* Background Colors */
+  --color-bg-primary: #0f1419;
+  --color-bg-secondary: #1a202c;
+  --color-bg-tertiary: #2d3748;
+  --color-bg-card: #1a202c;
+  --color-bg-overlay: rgba(255, 255, 255, 0.1);
+  --color-bg-backdrop: rgba(0, 0, 0, 0.7);
+
+  /* Text Colors */
+  --color-text-primary: #e2e8f0;
+  --color-text-secondary: #cbd5e0;
+  --color-text-muted: #a0aec0;
+  --color-text-inverse: #0f1419;
+  --color-text-on-brand: #ffffff;
+
+  /* Border Colors */
+  --color-border-primary: #2d3748;
+  --color-border-secondary: #4a5568;
+  --color-border-accent: var(--color-brand-primary);
+  --color-border-focus: var(--color-brand-primary);
+
+  /* Shadow Colors */
+  --color-shadow-light: rgba(0, 0, 0, 0.3);
+  --color-shadow-medium: rgba(0, 0, 0, 0.4);
+  --color-shadow-heavy: rgba(0, 0, 0, 0.6);
+
+  /* Gradient Colors (Dark optimized) */
+  --gradient-primary: linear-gradient(135deg, var(--color-brand-primary) 0%, var(--color-brand-secondary) 100%);
+  --gradient-secondary: linear-gradient(135deg, #7f9cf5 0%, #9f7aea 50%, #f6ad55 100%);
+  --gradient-accent: linear-gradient(135deg, var(--color-brand-accent) 0%, #ed8936 100%);
+  --gradient-success: linear-gradient(135deg, #48bb78 0%, #68d391 100%);
+  --gradient-card: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+
+  /* Component Specific Colors (Dark optimized) */
+  --color-mood-excellent: #48bb78;
+  --color-mood-good: #68d391;
+  --color-mood-okay: #ecc94b;
+  --color-mood-poor: #ed8936;
+  --color-mood-awful: #f56565;
+
+  --color-habit-completed: #48bb78;
+  --color-habit-pending: #4a5568;
+  --color-habit-missed: #f56565;
+
+  --color-achievement-unlocked: #f6ad55;
+  --color-achievement-locked: #4a5568;
+
+  --color-chat-sent: var(--color-brand-primary);
+  --color-chat-received: var(--color-primary-300);
+
+  /* Focus States */
+  --focus-ring-color: var(--color-brand-primary);
+  --focus-ring-offset: 2px;
+  --focus-ring-width: 2px;
+
+  /* Animation Colors */
+  --color-pulse: var(--color-brand-primary);
+
+  /* Status Colors */
+  --color-online: #48bb78;
+  --color-offline: #4a5568;
+  --color-away: #ed8936;
+  --color-busy: #f56565;
+}
+
+/* Dark Theme Component Styles */
+.theme-dark {
+  /* Background Styles */
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+
+  /* Smooth theme transition */
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  /* Card Styles */
+  .card {
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border-primary);
+    box-shadow: 0 1px 3px var(--color-shadow-light);
+  }
+
+  .card:hover {
+    box-shadow: 0 4px 6px var(--color-shadow-medium);
+    border-color: var(--color-border-secondary);
+  }
+
+  /* Button Styles */
+  .btn-primary {
+    background: var(--gradient-primary);
+    color: var(--color-text-on-brand);
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(135deg, var(--color-brand-primary-hover) 0%, #805ad5 100%);
+    transform: translateY(-1px);
+  }
+
+  .btn-secondary {
+    background-color: var(--color-bg-tertiary);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border-primary);
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--color-primary-300);
+    border-color: var(--color-border-secondary);
+  }
+
+  /* Input Styles */
+  .input-field {
+    background-color: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border-primary);
+    color: var(--color-text-primary);
+  }
+
+  .input-field::placeholder {
+    color: var(--color-text-muted);
+  }
+
+  .input-field:focus {
+    border-color: var(--color-border-focus);
+    box-shadow: 0 0 0 3px rgba(127, 156, 245, 0.1);
+    background-color: var(--color-bg-secondary);
+  }
+
+  /* Navigation Styles */
+  .nav-item {
+    color: var(--color-text-secondary);
+  }
+
+  .nav-item:hover {
+    color: var(--color-brand-primary);
+    background-color: rgba(127, 156, 245, 0.1);
+  }
+
+  .nav-item.active {
+    color: var(--color-brand-primary);
+    background-color: rgba(127, 156, 245, 0.15);
+    border-left: 3px solid var(--color-brand-primary);
+  }
+
+  /* Mood Tracker Styles */
+  .mood-excellent { 
+    background-color: var(--color-mood-excellent);
+    color: var(--color-text-inverse);
+  }
+  .mood-good { 
+    background-color: var(--color-mood-good);
+    color: var(--color-text-inverse);
+  }
+  .mood-okay { 
+    background-color: var(--color-mood-okay);
+    color: var(--color-text-inverse);
+  }
+  .mood-poor { 
+    background-color: var(--color-mood-poor);
+    color: var(--color-text-inverse);
+  }
+  .mood-awful { 
+    background-color: var(--color-mood-awful);
+    color: var(--color-text-inverse);
+  }
+
+  /* Habit Tracker Styles */
+  .habit-completed { 
+    background-color: var(--color-habit-completed);
+    color: var(--color-text-inverse);
+  }
+
+  .habit-pending {
+    background-color: var(--color-habit-pending);
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-border-primary);
+  }
+
+  .habit-missed {
+    background-color: var(--color-habit-missed);
+    color: var(--color-text-inverse);
+  }
+
+  /* Achievement Styles */
+  .achievement-unlocked {
+    background: var(--gradient-accent);
+    color: var(--color-text-inverse);
+    box-shadow: 0 4px 12px rgba(246, 173, 85, 0.3);
+  }
+
+  .achievement-locked {
+    background-color: var(--color-achievement-locked);
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border-primary);
+  }
+
+  /* Chat Styles */
+  .chat-message-sent {
+    background: var(--gradient-primary);
+    color: var(--color-text-on-brand);
+  }
+
+  .chat-message-received {
+    background-color: var(--color-chat-received);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border-primary);
+  }
+
+  /* Status Indicators */
+  .status-online { 
+    background-color: var(--color-online);
+    box-shadow: 0 0 0 2px var(--color-bg-card);
+  }
+  .status-offline { 
+    background-color: var(--color-offline);
+    box-shadow: 0 0 0 2px var(--color-bg-card);
+  }
+  .status-away { 
+    background-color: var(--color-away);
+    box-shadow: 0 0 0 2px var(--color-bg-card);
+  }
+  .status-busy { 
+    background-color: var(--color-busy);
+    box-shadow: 0 0 0 2px var(--color-bg-card);
+  }
+
+  /* Special Effects */
+  .glass-effect {
+    background: rgba(26, 32, 44, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Scrollbar Styles */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-bg-secondary);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border-primary);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-secondary);
+  }
+
+  /* Selection Styles */
+  ::selection {
+    background-color: rgba(127, 156, 245, 0.3);
+    color: var(--color-text-primary);
+  }
+
+  /* Focus Styles */
+  .focus-visible {
+    outline: var(--focus-ring-width) solid var(--focus-ring-color);
+    outline-offset: var(--focus-ring-offset);
+    box-shadow: 0 0 0 3px rgba(127, 156, 245, 0.1);
+  }
+
+  /* Animation Keyframes */
+  @keyframes pulse-dark {
+    0%, 100% { 
+      opacity: 1;
+      box-shadow: 0 0 0 0 rgba(127, 156, 245, 0.7);
+    }
+    50% { 
+      opacity: 0.8;
+      box-shadow: 0 0 0 10px rgba(127, 156, 245, 0);
+    }
+  }
+
+  .pulse {
+    animation: pulse-dark 2s ease-in-out infinite;
+  }
+
+  /* Table Styles */
+  .table {
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border-primary);
+  }
+
+  .table th {
+    background-color: var(--color-bg-tertiary);
+    color: var(--color-text-primary);
+    border-bottom: 1px solid var(--color-border-primary);
+  }
+
+  .table td {
+    border-bottom: 1px solid var(--color-border-primary);
+    color: var(--color-text-secondary);
+  }
+
+  .table tr:hover {
+    background-color: var(--color-bg-tertiary);
+  }
+
+  /* Modal Styles */
+  .modal-overlay {
+    background-color: var(--color-bg-backdrop);
+  }
+
+  .modal-content {
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border-primary);
+    box-shadow: 0 20px 25px var(--color-shadow-heavy);
+  }
+
+  /* Tooltip Styles */
+  .tooltip {
+    background-color: var(--color-bg-tertiary);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border-primary);
+    box-shadow: 0 4px 6px var(--color-shadow-medium);
+  }
+
+  .tooltip::before {
+    border-top-color: var(--color-border-primary);
+  }
+}
+
+/* Dark Theme Utility Classes */
+.text-brand { color: var(--color-brand-primary); }
+.bg-brand { background: var(--gradient-primary); }
+.border-brand { border-color: var(--color-brand-primary); }
+
+.text-success { color: var(--color-success-600); }
+.bg-success { background-color: var(--color-success-500); }
+
+.text-warning { color: var(--color-warning-600); }
+.bg-warning { background-color: var(--color-warning-500); }
+
+.text-error { color: var(--color-error-600); }
+.bg-error { background-color: var(--color-error-500); }
+
+.text-info { color: var(--color-info-600); }
+.bg-info { background-color: var(--color-info-500); }
+
+/* Dark Theme Responsive Adjustments */
+@media (max-width: 768px) {
+  .theme-dark {
+    .card {
+      border-radius: 12px;
+      margin: 8px;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+      padding: 14px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+    }
+
+    .nav-item {
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 2px 0;
+    }
+  }
+}
+
+/* High Contrast Dark Mode Support */
+@media (prefers-contrast: high) {
+  .theme-dark {
+    --color-bg-primary: #000000;
+    --color-text-primary: #ffffff;
+    --color-border-primary: #ffffff;
+    
+    .card {
+      border: 2px solid var(--color-border-primary);
+    }
+    
+    .btn-primary {
+      background: #ffffff;
+      color: #000000;
+    }
+  }
+}
+
+/* Reduced Motion for Dark Theme */
+@media (prefers-reduced-motion: reduce) {
+  .theme-dark {
+    .btn-primary:hover,
+    .card:hover {
+      transform: none;
+    }
+    
+    .pulse {
+      animation: none;
+    }
+  }
+}
+
+/* Print Styles for Dark Theme */
+@media print {
+  .theme-dark {
+    --color-bg-primary: #ffffff;
+    --color-text-primary: #000000;
+    --color-text-secondary: #333333;
+    
+    .card {
+      background: white;
+      border: 1px solid #cccccc;
+      box-shadow: none;
+    }
+    
+    .btn-primary {
+      background: #000000;
+      color: #ffffff;
+      border: 1px solid #000000;
+    }
+    
+    .btn-secondary {
+      background: white;
+      color: black;
+      border: 1px solid #cccccc;
+    }
+  }
+}

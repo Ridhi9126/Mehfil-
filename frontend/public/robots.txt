@@ -1,0 +1,54 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Allow all pages to be crawled
+Allow: /login
+Allow: /signup
+Allow: /about
+
+# Sitemap location
+Sitemap: https://mehfil.app/sitemap.xml
+
+# Crawl delay (requests per second)
+Crawl-delay: 1
+
+# Disallow admin and API routes
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /profile/
+
+# Disallow private user data
+Disallow: /chat/
+Disallow: /messages/
+Disallow: /settings/
+
+# Allow search engines to index public content
+Allow: /public/
+Allow: /assets/
+
+# Specific rules for common bots
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 3
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 5
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 3
